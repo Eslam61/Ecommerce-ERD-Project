@@ -1,0 +1,29 @@
+# E-Commerce Database ERD Project
+
+## Project Overview
+This project represents the database design for an e-commerce platform.
+
+## Core User Entities
+- Users
+- Customers
+- Admins
+- Roles
+
+### Relationships
+- User → Customer : One-to-One
+- User → Admin : One-to-One
+- Role → Users : One-to-Many
+
+## Product & Categories Entities
+- Products
+- Categories
+- Product_Images
+- Inventory
+
+### Relationships
+- Category → Products : One-to-Many
+- Product → Product_Images : One-to-Many
+- Product → Inventory : One-to-One
+
+## Use Case
+This database is designed to manage users, products, categories, inventory, and permissions inside an e-commerce system.
